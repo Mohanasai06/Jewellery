@@ -1,0 +1,332 @@
+.categories{
+  padding:100px 8%;
+  background:#FFF8F0;
+}
+
+.categories h2{
+  text-align:center;
+  font-size:45px;
+  color:#D4AF37;
+  margin-bottom:60px;
+}
+
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.category-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  transition:.4s;
+  cursor:pointer;
+}
+
+.category-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.category-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.category-card:hover img{
+  transform:scale(1.1);
+}
+
+.category-card h3{
+  text-align:center;
+  padding:20px;
+}.products{
+  padding:100px 8%;
+}
+
+.products h2{
+  text-align:center;
+  font-size:45px;
+  color:#D4AF37;
+  margin-bottom:60px;
+}
+
+.products-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:35px;
+}
+
+.product-card{
+  background:
+  rgba(255,255,255,0.75);
+
+  backdrop-filter:blur(15px);
+
+  border-radius:25px;
+  overflow:hidden;
+
+  transition:.4s;
+  position:relative;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 20px 40px rgba(0,0,0,.12);
+}
+
+.product-image{
+  position:relative;
+  overflow:hidden;
+}
+
+.product-image img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.product-card:hover img{
+  transform:scale(1.1);
+}
+
+.wishlist-btn{
+  position:absolute;
+  top:15px;
+  right:15px;
+
+  border:none;
+
+  width:45px;
+  height:45px;
+
+  border-radius:50%;
+
+  background:white;
+
+  cursor:pointer;
+
+  font-size:18px;
+  color:#B76E79;
+}
+
+.product-content{
+  padding:25px;
+}
+
+.product-content h3{
+  margin-bottom:10px;
+}
+
+.rating{
+  color:#D4AF37;
+  margin-bottom:15px;
+}
+
+.product-content h4{
+  color:#B76E79;
+  margin-bottom:20px;
+}
+
+.cart-btn{
+  width:100%;
+  border:none;
+
+  padding:14px;
+
+  border-radius:30px;
+
+  background:#D4AF37;
+  color:white;
+
+  cursor:pointer;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+
+  transition:.4s;
+}
+
+.cart-btn:hover{
+  background:#B76E79;
+}/* TESTIMONIALS */
+
+.testimonials{
+  padding:100px 8%;
+  background:#fff;
+}
+
+.testimonials h2{
+  text-align:center;
+  color:#D4AF37;
+  margin-bottom:50px;
+  font-size:45px;
+}
+
+.testimonial-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:30px;
+}
+
+.testimonial-card{
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,.08);
+
+  transition:.4s;
+}
+
+.testimonial-card:hover{
+  transform:translateY(-10px);
+}
+
+.testimonial-card h4{
+  margin-top:20px;
+  color:#B76E79;
+}
+
+/* COUNTERS */
+
+.counter-section{
+  padding:100px 8%;
+
+  background:
+  linear-gradient(
+  135deg,
+  #D4AF37,
+  #B76E79
+  );
+
+  color:white;
+
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  gap:30px;
+}
+
+.counter-box{
+  text-align:center;
+}
+
+.counter-box h2{
+  font-size:55px;
+}
+
+.counter-box p{
+  margin-top:10px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+  padding:100px 8%;
+  text-align:center;
+}
+
+.newsletter h2{
+  font-size:45px;
+  color:#D4AF37;
+}
+
+.newsletter p{
+  margin:20px 0;
+}
+
+.newsletter-form{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.newsletter-form input{
+  width:350px;
+  max-width:90%;
+
+  padding:15px;
+
+  border-radius:30px;
+
+  border:
+  1px solid #ccc;
+}
+
+.newsletter-form button{
+  padding:15px 30px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:#D4AF37;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.newsletter-form button:hover{
+  background:#B76E79;
+}.discount-badge{
+  display:inline-block;
+
+  background:#B76E79;
+
+  color:white;
+
+  padding:5px 12px;
+
+  border-radius:20px;
+
+  font-size:12px;
+
+  margin-bottom:10px;
+}
+
+.product-buttons{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.quick-btn{
+  border:1px solid #D4AF37;
+
+  background:transparent;
+
+  color:#D4AF37;
+
+  padding:12px;
+
+  border-radius:30px;
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.quick-btn:hover{
+  background:#D4AF37;
+  color:white;
+}

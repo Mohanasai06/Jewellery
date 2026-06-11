@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#FFF8F0;
+  color:#1C1C1C;
+  overflow-x:hidden;
+}
+
+h1,h2,h3,h4{
+  font-family:'Playfair Display',serif;
+}
+
+.page-title{
+  text-align:center;
+  padding:120px 0;
+  font-size:50px;
+  color:#D4AF37;
+}

@@ -1,0 +1,87 @@
+.collection-hero{
+  height:50vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  background:
+  linear-gradient(
+  rgba(0,0,0,.4),
+  rgba(0,0,0,.4)
+  ),
+  url("../assets/images/hero-banner.jpg");
+
+  background-size:cover;
+  background-position:center;
+
+  color:white;
+}
+
+.collection-hero h1{
+  font-size:60px;
+}
+
+.collection-hero p{
+  margin-top:15px;
+}
+
+.collection-controls{
+  padding:50px 8%;
+}
+
+.collection-controls input{
+  width:100%;
+  max-width:500px;
+
+  display:block;
+  margin:auto;
+
+  padding:15px;
+
+  border-radius:30px;
+
+  border:1px solid #ccc;
+}
+
+.filter-buttons{
+  margin-top:30px;
+
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.filter-buttons button{
+  border:none;
+
+  padding:12px 25px;
+
+  border-radius:30px;
+
+  background:#D4AF37;
+  color:white;
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.filter-buttons button:hover{
+  background:#B76E79;
+}
+
+.collections-grid{
+  padding:0 8% 100px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:30px;
+}

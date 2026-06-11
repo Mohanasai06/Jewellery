@@ -1,0 +1,186 @@
+.contact-hero{
+  height:50vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  background:
+  linear-gradient(
+  rgba(0,0,0,.4),
+  rgba(0,0,0,.4)
+  ),
+  url("../assets/images/about-banner.jpg");
+
+  background-size:cover;
+  background-position:center;
+
+  color:white;
+}
+
+.contact-hero h1{
+  font-size:60px;
+}
+
+.contact-section{
+  padding:100px 8%;
+
+  display:grid;
+  grid-template-columns:2fr 1fr;
+
+  gap:50px;
+}
+
+.contact-form{
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact-form h2{
+  color:#D4AF37;
+  margin-bottom:30px;
+}
+
+.contact-form form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:15px;
+
+  border:1px solid #ddd;
+
+  border-radius:12px;
+
+  outline:none;
+}
+
+.contact-form button{
+  background:#D4AF37;
+
+  color:white;
+
+  border:none;
+
+  padding:15px;
+
+  border-radius:30px;
+
+  cursor:pointer;
+
+  transition:.4s;
+}
+
+.contact-form button:hover{
+  background:#B76E79;
+}
+
+.contact-info{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.info-card{
+  background:white;
+
+  padding:25px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,.08);
+}
+
+.info-card h3{
+  color:#D4AF37;
+}
+
+.map-section{
+  padding:100px 8%;
+}
+
+.map-section h2{
+  text-align:center;
+
+  color:#D4AF37;
+
+  margin-bottom:40px;
+}
+
+.map-box{
+  height:400px;
+
+  border-radius:20px;
+
+  background:#eee;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:24px;
+}
+
+.faq-section{
+  padding:100px 8%;
+}
+
+.faq-section h2{
+  text-align:center;
+
+  color:#D4AF37;
+
+  margin-bottom:50px;
+}
+
+.faq-item{
+  margin-bottom:20px;
+
+  border-radius:15px;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.08);
+}
+
+.faq-question{
+  padding:20px;
+
+  background:#D4AF37;
+
+  color:white;
+
+  cursor:pointer;
+}
+
+.faq-answer{
+  padding:20px;
+
+  background:white;
+}
+
+@media(max-width:768px){
+
+.contact-section{
+  grid-template-columns:1fr;
+}
+
+.contact-hero h1{
+  font-size:40px;
+}
+
+}
